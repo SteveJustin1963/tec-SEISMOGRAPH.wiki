@@ -296,3 +296,20 @@ To make this code functionally correct and meaningful in a real-world scenario, 
 
 We need the details for Seismic data processing aka a complex topic, involving digital signal processing, hardware interfacing, and potentially machine learning etc
 
+## SEEDS
+Seismic stations are facilities equipped with instruments called seismometers that are designed to detect and record ground motion caused by earthquakes, volcanic activity, and other sources of seismic energy. These stations are essential for monitoring and studying earthquakes and seismic events.
+
+One of the standard formats used to store seismic data is called the Standard for the Exchange of Earthquake Data (SEED). Within the SEED format, a common sub-format for seismic data is known as MiniSEED.
+
+MiniSEED is a compact binary format that stores seismic waveforms in a highly compressed manner, making it efficient for storage and transmission. It is designed to capture and represent the raw data recorded by a seismometer. Each seismic station continuously records ground motion as a time series of digital samples, typically at a high sampling rate.
+
+The MiniSEED format organizes the recorded data into logical units called data records. Each data record contains a specific time range of seismic data samples, typically spanning a few seconds to a few minutes. These data records are timestamped and grouped together to form a continuous sequence of seismic waveforms over time.
+
+MiniSEED records consist of a fixed-size header section followed by the actual waveform data. The header contains essential metadata information about the recorded data, including details such as the sampling rate, sensor type, location, and calibration factors. This metadata helps in interpreting and analyzing the recorded seismic data accurately.
+
+The waveform data within MiniSEED records is usually stored in a compressed format, reducing the file size significantly while retaining the essential information. Various compression algorithms, such as Steim encoding or simple packing, are commonly used to achieve this compression.
+
+MiniSEED files can be processed and analyzed using specialized software and tools developed for seismological research and earthquake monitoring. These tools can read and interpret the metadata and waveform data from MiniSEED files, allowing scientists and seismologists to study seismic events, perform earthquake analysis, and generate useful insights about Earth's structure and seismic activity.
+
+In summary, seismic stations record ground motion using seismometers, and MiniSEED is a compact binary format used to store the recorded seismic waveforms. It provides an efficient and standardized way to exchange and analyze seismic data, enabling researchers to study earthquakes and monitor seismic activity effectively.
+
