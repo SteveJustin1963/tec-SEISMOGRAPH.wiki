@@ -103,7 +103,7 @@ with a few improvements:
 3. We should also ensure to provide meaningful comments for each function.
 4. We can add type hints to each function signature. This can help other developers understand what each function is expecting and returning.
 
-Here's the improved code:
+code:
 
 ``` 
 # Data Acquisition
